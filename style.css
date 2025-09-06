@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Montserrat", 'sans-serif';
+    line-height: 1.6;
+    background-color: #FFFFFF;
+    color: #2d2159;
+    padding: 20px;
+    
+}
+
+/* Header Styling */
+header {
+    background-color: #d6d6d6;
+    color: #9C528B;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    border-width: 5px;
+    border-color: #FF89E9;
+    border-style: solid;
+}
+
+/* Section Styling */
+section {
+    background: #FFFFFF;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-width: 5px;
+    border-color: #FF89E9;
+    border-style: solid;
+}
+
+/* Headings */
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #1D1E2C;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-top: 10px;
+    color: #1D1E2C;
+}
+
+h4 {
+    margin-top: 10px;
+    color: #1D1E2C;
+}
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #FFFFFF;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #FF89E9;
+}
+
